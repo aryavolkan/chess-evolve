@@ -139,14 +139,3 @@ Two workflows (`.github/workflows/`):
 - `pr-quality.yml`: Python lint+tests, GDScript lint
 
 Run locally before PR: `./scripts/lint_and_test.sh`
-
-## Communication with the user
-
-Explain things in ASD-STE100 (Simplified Technical English):
-
-- Use short sentences (20 words or fewer). Put one topic in each sentence.
-- Use the active voice and the present tense.
-- Use simple words. Use one word for one meaning. Do not use slang or idioms.
-- Use "must" for a requirement and "can" for a possibility.
-- Use lists for steps and for items. Keep a paragraph to 6 sentences or fewer.
-- Technical names (for example: NEAT, Hall of Fame, genome) are permitted.
