@@ -46,3 +46,9 @@ graphify-out/
 
 # maturin wheel output
 dist/
+
+# Tool caches and dependencies
+.pytest_cache/
+.ruff_cache/
+.puzzle_cache/
+node_modules/
