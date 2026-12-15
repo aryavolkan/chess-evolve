@@ -6,6 +6,9 @@ on:
   pull_request:
   workflow_dispatch:
 
+env:
+  RUSTFLAGS: -C target-cpu=generic
+
 jobs:
   lint:
     runs-on: ubuntu-latest
