@@ -100,7 +100,7 @@ Populations are numpy float32 arrays (`pop_size x genome_size`). Each generation
 - Input: 389 floats (6 piece planes x 64 squares, signed +/-1, plus side-to-move and castling)
 - Hidden: 64 neurons, tanh (fixed-topology) or variable (NEAT)
 - Output: 4096 logits (64x64 from-to pairs), masked to legal moves
-- ~33K trainable parameters (fixed-topology)
+- ~291K trainable parameters (fixed-topology)
 
 ### Fitness function
 
@@ -139,14 +139,3 @@ Two workflows (`.github/workflows/`):
 - `pr-quality.yml`: Python lint+tests, GDScript lint
 
 Run locally before PR: `./scripts/lint_and_test.sh`
-
-## Communication with the user
-
-Explain things in ASD-STE100 (Simplified Technical English):
-
-- Use short sentences (20 words or fewer). Put one topic in each sentence.
-- Use the active voice and the present tense.
-- Use simple words. Use one word for one meaning. Do not use slang or idioms.
-- Use "must" for a requirement and "can" for a possibility.
-- Use lists for steps and for items. Keep a paragraph to 6 sentences or fewer.
-- Technical names (for example: NEAT, Hall of Fame, genome) are permitted.
